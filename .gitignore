@@ -1,0 +1,47 @@
+# Local builds and editor state
+/build/
+/out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+CMakeUserPresets.json
+compile_commands.json
+.vscode/
+.idea/
+.vs/
+imgui.ini
+*.o
+*.obj
+*.pdb
+*.exe
+*.log
+*.vsix
+*.user
+*.swp
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+
+# Android builds and signing files
+/android/build/
+/android/app/build/
+.gradle/
+.cxx/
+.externalNativeBuild/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
